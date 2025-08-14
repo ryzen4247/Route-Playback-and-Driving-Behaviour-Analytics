@@ -1,0 +1,137 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Fleet Management Theme - Deep Tech Blues */
+    --background: 210 30% 8%;
+    --foreground: 210 40% 98%;
+
+    --card: 210 25% 12%;
+    --card-foreground: 210 35% 95%;
+
+    --popover: 210 25% 12%;
+    --popover-foreground: 210 35% 95%;
+
+    --primary: 195 85% 55%;
+    --primary-foreground: 210 40% 98%;
+    --primary-glow: 195 85% 65%;
+
+    --secondary: 220 30% 20%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 220 25% 15%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 160 75% 50%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 210 40% 98%;
+
+    --success: 142 76% 36%;
+    --success-foreground: 210 40% 98%;
+
+    --border: 220 25% 18%;
+    --input: 220 25% 18%;
+    --ring: 195 85% 55%;
+
+    --radius: 0.75rem;
+
+    /* Fleet-specific colors */
+    --vehicle-active: 195 85% 55%;
+    --vehicle-inactive: 215 20% 45%;
+    --route-primary: 195 85% 55%;
+    --route-secondary: 160 75% 50%;
+    --event-speeding: 0 84% 60%;
+    --event-harsh: 38 92% 50%;
+    --event-cable: 280 65% 60%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(195 85% 55%), hsl(195 85% 65%));
+    --gradient-dashboard: linear-gradient(135deg, hsl(210 30% 8%), hsl(220 25% 12%));
+    --gradient-card: linear-gradient(145deg, hsl(210 25% 12%), hsl(220 25% 15%));
+    --gradient-hero: linear-gradient(135deg, hsl(195 85% 55%) 0%, hsl(160 75% 50%) 100%);
+
+    /* Shadows */
+    --shadow-primary: 0 10px 30px -10px hsl(195 85% 55% / 0.3);
+    --shadow-card: 0 8px 25px -8px hsl(210 30% 8% / 0.4);
+    --shadow-glow: 0 0 40px hsl(195 85% 55% / 0.2);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --sidebar-background: 210 25% 10%;
+    --sidebar-foreground: 210 35% 85%;
+    --sidebar-primary: 195 85% 55%;
+    --sidebar-primary-foreground: 210 40% 98%;
+    --sidebar-accent: 220 25% 15%;
+    --sidebar-accent-foreground: 210 35% 85%;
+    --sidebar-border: 220 25% 18%;
+    --sidebar-ring: 195 85% 55%;
+  }
+
+  .light {
+    /* Light mode variant for fleet management */
+    --background: 210 20% 98%;
+    --foreground: 210 30% 8%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 30% 8%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 30% 8%;
+
+    --primary: 195 85% 45%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 195 85% 55%;
+
+    --secondary: 210 20% 92%;
+    --secondary-foreground: 210 30% 8%;
+
+    --muted: 210 20% 95%;
+    --muted-foreground: 215 25% 35%;
+
+    --accent: 160 75% 40%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --warning: 38 92% 45%;
+    --warning-foreground: 0 0% 100%;
+
+    --success: 142 76% 30%;
+    --success-foreground: 0 0% 100%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 195 85% 45%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(195 85% 45%), hsl(195 85% 55%));
+    --gradient-dashboard: linear-gradient(135deg, hsl(210 20% 98%), hsl(210 20% 95%));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(210 20% 98%));
+    
+    --shadow-primary: 0 10px 30px -10px hsl(195 85% 45% / 0.2);
+    --shadow-card: 0 8px 25px -8px hsl(210 30% 8% / 0.1);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
